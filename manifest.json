@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Token Tracker",
+  "version": "1.0.0",
+  "description": "Estimates token usage in Claude.ai conversations with handoff export.",
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["clipboardWrite"]
+}
